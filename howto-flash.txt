@@ -1,0 +1,6 @@
+nix-shell -p gcc-arm-embedded gnumake python3 dfu-util qmk
+then
+make keychron/v3/iso_encoder:vial
+then
+make keychron/v3/iso_encoder:vial:flash
+plug out the keyboard and plug it back in while pressing esc
